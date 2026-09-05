@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تكنو هاردوير | متجر قطع الكمبيوتر</title>
+    <link rel="stylesheet" href="co.css">
+    <script src="co.js"></script>
+</head>
+<body>
+
+    <header>
+        <div class="logo">XOX<span>STORE</span></div>
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="ابحث عن: RTX, Ryzen, SSD..." onkeyup="searchProducts()">
+            <button><i class="fas fa-search"></i>search</button>
+           
+        </div>
+        <div class="header-icons">
+            <div class="cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span id="cart-count">0</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <aside class="sidebar">
+            <h3>التصنيفات</h3>
+            <nav>
+                <button class="filter-btn active" onclick="filterCategory('all', this)">الكل</button>
+                <button class="filter-btn" onclick="filterCategory('GPU', this)">كروت الشاشة</button>
+                <button class="filter-btn" onclick="filterCategory('CPU', this)">المعالجات</button>
+                <button class="filter-btn" onclick="filterCategory('ssd', this)">التخزين</button>
+                <button class="filter-btn" onclick="filterCategory('RAM', this)">الرامات</button>
+                <button class="filter-btn" onclick="filterCategory('Cooling', this)">التبريد</button>
+                <button class="filter-btn" onclick="filterCategory('Motherboard', this)">لوحة اوم</button>
+            </nav>
+        </aside>
+
+        <section class="content">
+            <h2 id="category-title">جميع المنتجات</h2>
+            <div class="products-grid" id="productsGrid">
+                <!-- المنتجات يتم توليدها بواسطة JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
